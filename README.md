@@ -1,4 +1,4 @@
-<img src="./ridge.svg" width="100%" alt="Singh Shashi · Product Engineer at Varium Technologies · Bharuch, India. Two hikers on a monsoon hillside, marked Design and Build.">
+<img src="./ridge-motion.gif" width="100%" alt="Singh Shashi · Product Engineer at Varium Technologies · Bharuch, India. Two hikers on a monsoon hillside, marked Design and Build.">
 
 <p align="center">
   I build web applications, from the first interaction to the deployment pipeline.<br>
