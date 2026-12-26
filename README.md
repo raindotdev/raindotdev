@@ -9,4 +9,4 @@
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,supabase,cloudflare,docker,githubactions,git,linux&amp;perline=10" width="360" alt="TypeScript, React, Next.js, Node.js, Supabase, Cloudflare, Docker, GitHub Actions, Git and Linux">
 </p>
 
-<p align="center"><a href="https://x.com/shxsh1tf">Connect on X ↗</a></p>
+<p align="center"><a href="https://x.com/raindotdev">Connect on X ↗</a></p>
