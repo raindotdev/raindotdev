@@ -1,12 +1,12 @@
 <h1 align="center">Singh Shashi</h1>
 
 <p align="center">
-  <strong>Full-stack developer at Varium Technologies</strong><br>
+  <strong>Product Engineer at Varium Technologies</strong><br>
   Bharuch, India &nbsp;·&nbsp; <a href="https://x.com/shxsh1tf">@shxsh1tf ↗</a>
 </p>
 
 <p align="center">
-  I build web apps with clean interfaces, simple APIs, and predictable deployments.
+  I build web apps with clean interfaces, simple APIs, and predictable deployments and pipelines.
 </p>
 
 <p align="center">
@@ -14,5 +14,5 @@
 </p>
 
 <p align="center">
-  <em>Currently testing how well small language models handle coding tasks on my Fedora laptop.</em>
+  <em>Currently testing how well small language models handle coding tasks on mylaptop.</em>
 </p>
