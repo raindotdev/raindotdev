@@ -1,18 +1,12 @@
-<h1 align="center">Singh Shashi</h1>
+<img src="./bharuch.svg" width="100%" alt="Singh Shashi · Product Engineer at Varium Technologies · Bharuch, India. A sunrise framed by a jaali arch.">
 
 <p align="center">
-  <strong>Product Engineer at Varium Technologies</strong><br>
-  Bharuch, India &nbsp;·&nbsp; <a href="https://x.com/shxsh1tf">@shxsh1tf ↗</a>
+  I build web applications, from the first interaction to the deployment pipeline.<br>
+  Lately, I’ve been testing which coding tasks a small language model can handle on my laptop.
 </p>
 
 <p align="center">
-  I build web apps with clean interfaces, simple APIs, and predictable deployments and pipelines.
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,supabase,cloudflare,docker,githubactions,git,linux&amp;perline=10" width="360" alt="TypeScript, React, Next.js, Node.js, Supabase, Cloudflare, Docker, GitHub Actions, Git and Linux">
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,supabase,cloudflare,docker,githubactions,git,linux&amp;perline=10" width="416" alt="TypeScript, React, Next.js, Node.js, Supabase, Cloudflare, Docker, GitHub Actions, Git and Linux">
-</p>
-
-<p align="center">
-  <em>Currently testing how well small language models handle coding tasks on mylaptop.</em>
-</p>
+<p align="center"><a href="https://x.com/shxsh1tf">Connect on X ↗</a></p>
