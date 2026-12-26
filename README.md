@@ -1,47 +1,17 @@
-<h1 align="center">Singh Shashi</h1>
-<p align="center"><code>full-stack developer · devops · linux</code></p>
+# Singh Shashi
 
-```text
-┌─ profile
-│
-├─ work      Varium Technologies
-├─ based     Bharuch, India
-├─ building  web products, tools, delivery systems
-└─ approach  useful software, calm UI, boring infra
-```
+**Full-stack developer** at Varium Technologies · Bharuch, India · [Connect on X ↗](https://x.com/shxsh1tf)
 
-I build software from the interface down to the deployment
-pipeline. Most days that means TypeScript, React, APIs,
-Cloudflare, databases, and a Linux terminal.
+I build web applications from the first screen to the deployment pipeline. I like interfaces that feel calm, APIs that are easy to understand, and infrastructure that stays boring.
 
-### `projects`
+## Tools I work with
 
-`01` **[ZzZ](https://github.com/raindotdev/ZzZ)**
+| Area | Tools |
+| --- | --- |
+| Frontend | TypeScript, JavaScript, React, Next.js |
+| Backend & data | Node.js, SQL, Supabase, Cloudflare Workers |
+| Development & delivery | Linux, Git, Docker, GitHub Actions |
 
-A small Chrome MV3 extension that captures downloadable PDFs
-already requested by a university learning platform. Vanilla
-JavaScript, no framework.
+## What I’m exploring
 
-`02` **[LonelyLess](https://github.com/raindotdev/LonelyLess)** · **[live](https://lonely-less-theta.vercel.app)**
-
-A private-by-default wellbeing check-in that runs entirely in
-the browser. React, local storage, and a deliberately small
-scoring interface.
-
-`03` **[Pomodoro Timer](https://github.com/raindotdev/Pomodoro-Timer)**
-
-A straightforward browser timer built with HTML, CSS, and JavaScript.
-
-### `working set`
-
-```text
-language   TypeScript / JavaScript / SQL
-web        React / Next.js / Node.js
-platform   Cloudflare Workers / Supabase / GitHub Actions
-system     Linux / Git / containers
-interest   terminal UI / AI tools / reliable delivery
-```
-
-### `contact`
-
-[GitHub](https://github.com/raindotdev) · [X](https://x.com/shxsh1tf)
+I’m experimenting with local language models on Fedora. One question I’m interested in is when a small model running on a laptop can handle a coding task on its own, and when it helps to bring in a larger model.
