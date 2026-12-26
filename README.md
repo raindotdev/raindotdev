@@ -1,17 +1,18 @@
-# Singh Shashi
+<h1 align="center">Singh Shashi</h1>
 
-**Full-stack developer** at Varium Technologies · Bharuch, India · [Connect on X ↗](https://x.com/shxsh1tf)
+<p align="center">
+  <strong>Full-stack developer at Varium Technologies</strong><br>
+  Bharuch, India &nbsp;·&nbsp; <a href="https://x.com/shxsh1tf">@shxsh1tf ↗</a>
+</p>
 
-I build web applications from the first screen to the deployment pipeline. I like interfaces that feel calm, APIs that are easy to understand, and infrastructure that stays boring.
+<p align="center">
+  I build web apps with clean interfaces, simple APIs, and predictable deployments.
+</p>
 
-## Tools I work with
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,supabase,cloudflare,docker,githubactions,git,linux&amp;perline=10" width="416" alt="TypeScript, React, Next.js, Node.js, Supabase, Cloudflare, Docker, GitHub Actions, Git and Linux">
+</p>
 
-| Area | Tools |
-| --- | --- |
-| Frontend | TypeScript, JavaScript, React, Next.js |
-| Backend & data | Node.js, SQL, Supabase, Cloudflare Workers |
-| Development & delivery | Linux, Git, Docker, GitHub Actions |
-
-## What I’m exploring
-
-I’m experimenting with local language models on Fedora. One question I’m interested in is when a small model running on a laptop can handle a coding task on its own, and when it helps to bring in a larger model.
+<p align="center">
+  <em>Currently testing how well small language models handle coding tasks on my Fedora laptop.</em>
+</p>
