@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" width="100%" alt="Singh Shashi · Product Engineer at Varium Technologies · Bharuch, India. Rick Astley dancing.">
+  <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" width="480" alt="Rick Astley dancing">
 </p>
 
 <p align="center">
@@ -7,16 +7,41 @@
   Lately, I’ve been testing which coding tasks a small language model can handle on my laptop.
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,py,java,spring,rust,tauri,supabase,postgres,aws,azure,gcp,cloudflare,docker,kubernetes,terraform,githubactions,git,bash,linux&amp;perline=11" width="400" alt="TypeScript, React, Next.js, Node.js, Python, Java, Spring, Rust, Tauri, Supabase, PostgreSQL, AWS, Azure, Google Cloud, Cloudflare, Docker, Kubernetes, Terraform, GitHub Actions, Git, Bash and Linux">
-</p>
+<h3 align="center">Stack</h3>
 
-<p align="center">
-  <b>Agentic</b><br><br>
-  <img src="https://cdn.simpleicons.org/langchain/1C3C3C/FFFFFF" height="36" alt="LangChain" title="LangChain">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/n8n" height="36" alt="n8n" title="n8n">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/ollama/000000/FFFFFF" height="36" alt="Ollama" title="Ollama">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/claude" height="36" alt="Claude" title="Claude">
-</p>
+<table align="center">
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,py,java,rust,bash" alt="TypeScript, Python, Java, Rust, Bash"></td>
+  </tr>
+  <tr>
+    <td><b>Frontend &amp; Desktop</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,tauri" alt="React, Next.js, Tailwind, Vite, Tauri"></td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,spring,postgres,supabase,redis" alt="Node.js, Spring, PostgreSQL, Supabase, Redis"></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,docker,kubernetes,terraform,ansible,githubactions,nginx,prometheus,grafana&perline=6" alt="AWS, Azure, Google Cloud, Cloudflare, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Nginx, Prometheus, Grafana"></td>
+  </tr>
+  <tr>
+    <td><b>Agentic &amp; AI</b></td>
+    <td><code>LangChain</code> <code>n8n</code> <code>Ollama</code> <code>Claude Code</code> <code>MCP</code> <code>llama.cpp</code></td>
+  </tr>
+  <tr>
+    <td><b>Design &amp; Motion</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ae,blender" alt="Figma, After Effects, Blender"><br><code>GSAP</code> <code>Motion</code> <code>Rive</code> <code>Lottie</code></td>
+  </tr>
+  <tr>
+    <td><b>Environment</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,git,neovim,postman" alt="Linux, Git, Neovim, Postman"></td>
+  </tr>
+  <tr>
+    <td><b>Terminal &amp; Debugging</b></td>
+    <td><code>tmux</code> <code>fzf</code> <code>ripgrep</code> <code>jq</code> <code>lazygit</code> <code>k9s</code><br><code>systemd</code> <code>strace</code> <code>tcpdump</code> <code>dig</code></td>
+  </tr>
+</table>
 
 <p align="center"><a href="https://x.com/raindotdev">Connect on X ↗</a></p>
