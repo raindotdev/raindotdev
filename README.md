@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I’m Shashi <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="32" alt="👋"></h2>
+<h2 align="center">Him shashi <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="32" alt=""></h2>
 
 <p align="center">
   <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" width="360" alt="Rick Astley dancing">
