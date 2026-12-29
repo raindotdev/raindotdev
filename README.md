@@ -1,7 +1,7 @@
 <h1 align="center">Shashi</h1>
 
 <p align="center">
-  <strong>Product Engineer at Varium Technologies</strong> · Bharuch<br>
+  <strong>Product Engineer at Varium Technologies</strong> · Bharuch/Vadodara<br>
   I build CI/CD pipelines and automate cloud deployments on AWS and Azure with Linux.
 </p>
 
