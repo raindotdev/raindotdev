@@ -1,0 +1,1 @@
+The tool strips use [Devicon](https://github.com/devicons/devicon) icons under its [MIT license](DEVICON-LICENSE.txt). The AWS wordmark comes from Devicon v2.16.0 with a light lettering variant for dark backgrounds. All marks belong to their respective owners.

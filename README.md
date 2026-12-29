@@ -2,14 +2,11 @@
 
 Product engineer at Varium Technologies, Bharuch.
 
-I build web apps, from first click to deploy.  
-Lately, testing which coding tasks a small language model can handle on my laptop.
+I work with AWS, Azure and Linux. I build CI/CD pipelines and automate cloud deployments.
 
-### Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.png">
+  <img src="./assets/stack-light.png" width="100%" alt="AWS, Azure, Linux, GitHub Actions, Docker, Kubernetes, Git and Python">
+</picture>
 
-**Languages**: TypeScript, Python, Rust  
-**Web and desktop**: React, Next.js, Tauri  
-**Data**: PostgreSQL  
-**Infra**: Docker, Kubernetes, Linux
-
-[Connect on X](https://x.com/raindotdev)
+[LinkedIn](https://www.linkedin.com/in/kysez/) · [X](https://x.com/raindotdev) · [Instagram](https://www.instagram.com/kysez/)
