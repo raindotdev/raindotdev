@@ -5,10 +5,14 @@
   I build CI/CD pipelines and automate cloud deployments on AWS and Azure with Linux.
 </p>
 
+<p align="center">
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/compact-dark.png">
+  <source media="(max-width: 600px)" srcset="./assets/compact-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-16-dark.png">
   <img src="./assets/tools-16-light.png" width="100%" alt="AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Linux, Bash, Git, GitHub Actions, Jenkins, Python, n8n, Playwright, Grafana and Datadog">
 </picture>
+</p>
 
 <p align="center">
   <a href="https://www.instagram.com/kysez/" title="Instagram · @kysez"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-dark.svg"><img src="./assets/instagram-light.svg" width="28" height="28" alt="Instagram · @kysez"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
