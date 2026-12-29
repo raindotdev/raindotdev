@@ -6,7 +6,7 @@ I work with AWS, Azure and Linux. I build CI/CD pipelines and automate cloud dep
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.png">
-  <img src="./assets/stack-light.png" width="100%" alt="AWS, Azure, Linux, GitHub Actions, Docker, Kubernetes, Git, Python, n8n, Playwright, Grafana and Datadog">
+  <img src="./assets/stack-light.png" width="100%" alt="AWS, Azure, Terraform, Ansible, Docker, Kubernetes, Linux, Bash, Git, GitHub Actions, Jenkins, Python, n8n, Playwright, Grafana and Datadog">
 </picture>
 
 <p>
